@@ -24,3 +24,5 @@ IDEA сама подтыкает JavaFX-модули из Maven-библиоте
 
 Либо из терминала (если java в PATH):
 java -cp "target/classes;<все javafx jar из .m2>" app.CalculatorLauncher
+
+Тяжело...
